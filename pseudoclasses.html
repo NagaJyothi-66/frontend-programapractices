@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <title> Pseudo Classes</title>
+    <style>
+      a:link{
+           background-color: #faebd7;
+           border: 2px dashed black; 
+           color: red;
+           text-decoration: none;
+
+        } 
+        a:hover{
+            border: 4px solid pink;
+            background-color: blue;
+        } 
+        input:focus{
+            background-color: darkmagenta;
+            border:2px solid yellow;
+        }
+        input:not([type="email"]){
+            background-color:aqua;
+            border:2px solid rgb(195, 221, 79);
+
+           }
+           input:invalid{
+            background-color: crimson;
+            border:4px double teal;
+           }
+           input:valid{
+            background-color: rgb(209, 205, 205);
+            border:9px dashed purple;
+           }
+           a:visited{
+            border-radius: 60px;
+           }
+           li:first-child{
+            border:2px dotted lawngreen;
+            background-color: darkseagreen;
+           }
+           li:nth-child(3){
+           border:2px dotted black;
+            background-color: #faebd7;
+           }
+           li:last-child{
+           border:2px dotted rgb(243, 233, 233);
+            background-color: #c30b20;
+           }
+    </style>
+</head>
+<body>
+    <a href ="https:www.google.com" > Click Here</a>
+    <br><br>
+<input>
+<br><br>
+<input type="text">
+<br><br>
+<input type="email"> 
+<br><br>
+<input type="number" min="17" max="97">
+<br><br><br>
+<ul>
+    
+    <li>item1</li>
+    <li>item2</li>
+    <li>item3</li> 
+    <li>item4</li>
+    <li>item5</li>
+     
+</ul>
+</body>
+</html>
