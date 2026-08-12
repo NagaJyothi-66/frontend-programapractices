@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <title>Animations and Transformations</title>
+    <style>
+        .slide{
+            border: 3px solid pink;
+            height: 400px;
+            width: 600px;
+            background-image: url("veggies.jpg");
+            background-color: aqua;
+            animation-name: sliding;
+            animation-duration: 2s;
+            animation-iteration-count:infinite;
+          
+        }
+        @keyframes sliding {
+            0%{
+                background-color: black;
+                border: 4px dotted #9acd32;
+                transform: translate(0px ,0px);
+            }
+            25%{
+                background-color: rgb(219, 21, 21);
+                border: 4px dotted #5918f0;
+                transform: translate(180px ,0px);
+            }
+            50%{
+                background-color: rgb(16, 15, 15);
+                border: 4px dotted #fcf80a;
+                transform: translate(180px ,180px);
+            }
+            100%{
+                background-color: rgb(18, 104, 234);
+                border: 9px solid rgb(162, 248, 12);
+                transform: translate(0px ,180px);
+               
+            }
+            
+        }
+    </style>
+</head>
+<body>
+   <p class="slide"></p>
+   
+</body>
+</html>
